@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "question": "什么是 Agent？",
+      "expect_tool": "search_docs",
+      "expect_keywords": ["感知环境", "工具", "循环"]
+    },
+    {
+      "question": "RAG 是什么，有什么用？",
+      "expect_tool": "search_docs",
+      "expect_keywords": ["检索", "幻觉"]
+    },
+    {
+      "question": "BM25 的参数有什么含义？",
+      "expect_tool": "search_docs",
+      "expect_keywords": ["词频", "文档"]
+    },
+    {
+      "question": "计算 12*(3+4)",
+      "expect_tool": "calculate",
+      "expect_keywords": ["84"]
+    },
+    {
+      "question": "记住 我的名字是小明",
+      "expect_tool": "remember",
+      "expect_keywords": ["记住", "小明"]
+    },
+    {
+      "question": "回想一下我的名字",
+      "expect_tool": "recall",
+      "expect_keywords": ["名字"]
+    },
+    {
+      "question": "现在几点了？",
+      "expect_tool": "now",
+      "expect_keywords": []
+    }
+  ]
+}

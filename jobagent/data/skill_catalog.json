@@ -1,0 +1,118 @@
+{
+  "note": "Agent 岗常见技能学习卡片。资源均为官方/权威文档；动手任务强调可验证产出，时长为大致估计。",
+  "skills": {
+    "LangChain": {
+      "why": "JD 高频要求；你已有自研 Agent 循环，学它是把手工实现换成成熟框架，面试能讲清取舍。",
+      "resources": [
+        {"name": "LangChain 官方文档（create_agent）", "url": "https://docs.langchain.com/oss/python/langchain/overview"},
+        {"name": "Quickstart", "url": "https://docs.langchain.com/oss/python/langchain/quickstart"}
+      ],
+      "tasks": ["用 create_agent 把你 StudyAgent 的 search_docs / calculate 注册成工具", "对比自研循环与框架的 trace 差异，写一篇 200 字结论"],
+      "verify": "能在 30 分钟内用 create_agent 跑通一个带 2 个工具的 Agent，并能说出 harness 与 model 的边界",
+      "hours": 6,
+      "priority": 1
+    },
+    "LangGraph": {
+      "why": "生产级 Agent 编排框架，多步任务/状态机/断点恢复都靠它，是 agent 岗分水岭。",
+      "resources": [
+        {"name": "LangGraph 官方文档", "url": "https://docs.langchain.com/oss/python/langgraph/overview"}
+      ],
+      "tasks": ["把 StudyAgent 的 ReAct 循环改成 LangGraph 状态图", "加入一个条件分支：检索失败时改写 query 重试"],
+      "verify": "能画出状态图节点与边，并解释循环终止条件",
+      "hours": 10,
+      "priority": 1
+    },
+    "向量数据库": {
+      "why": "RAG 岗必问；你现在是 BM25，补上向量召回才能说懂混合检索。",
+      "resources": [
+        {"name": "FAISS GitHub（官方）", "url": "https://github.com/facebookresearch/faiss"},
+        {"name": "Chroma 文档", "url": "https://docs.trychroma.com/"}
+      ],
+      "tasks": ["用 FAISS 或 Chroma 给你已有 RAG 项目建向量索引", "在 821 个文本块上对比 BM25 与向量检索的 Top-5 结果"],
+      "verify": "能说清 Embedding、相似度、召回率三者关系，并给出一组自己的对比数据",
+      "hours": 8,
+      "priority": 1
+    },
+    "MCP": {
+      "why": "模型上下文协议正在成为工具接入事实标准，JD 里已频繁出现。",
+      "resources": [
+        {"name": "MCP 官方介绍", "url": "https://modelcontextprotocol.io/introduction"}
+      ],
+      "tasks": ["把 StudyAgent 的工具注册表按 MCP tool schema 重写一遍", "阅读一个开源 MCP server 的源码并总结接入流程"],
+      "verify": "能手写一份符合 MCP 规范的 tool schema，并解释它和 Function Calling 的关系",
+      "hours": 5,
+      "priority": 2
+    },
+    "Function Calling": {
+      "aliases": ["Tool Calling", "工具调用", "Function Calling"],
+      "why": "工具调用的底层协议，你现在用了 schema 但没深入参数校验/错误回传。",
+      "resources": [
+        {"name": "OpenAI Function Calling 指南", "url": "https://platform.openai.com/docs/guides/function-calling"}
+      ],
+      "tasks": ["给你的工具加参数校验与结构化错误返回", "构造 5 个异常输入测试 Agent 的恢复能力"],
+      "verify": "能解释 tool_calls 消息结构，并说明工具失败如何回传给模型",
+      "hours": 4,
+      "priority": 2
+    },
+    "FastAPI": {
+      "why": "多个 JD 明确要求 FastAPI 封装 Agent 为 API；你用 Flask，迁移成本低。",
+      "resources": [
+        {"name": "FastAPI 官方文档", "url": "https://fastapi.tiangolo.com/"}
+      ],
+      "tasks": ["把 StudyAgent 的 /api/chat 用 FastAPI 重写", "加上 Pydantic 请求校验与自动 OpenAPI 文档"],
+      "verify": "能说清 FastAPI 相比 Flask 在类型校验和文档上的优势",
+      "hours": 4,
+      "priority": 2
+    },
+    "benchmark": {
+      "why": "你有 7 条用例，但还缺系统性评测方法——这是高级 agent 岗的加分项。",
+      "resources": [
+        {"name": "LangSmith 可观测与评测", "url": "https://docs.langchain.com/langsmith/observability"}
+      ],
+      "tasks": ["为 StudyAgent 增加 20 条用例并分维度统计", "做一次 A/B：BM25 vs 混合检索的成功率对比"],
+      "verify": "能给出一张评测表，并解释每个指标的定义与局限",
+      "hours": 6,
+      "priority": 2
+    },
+    "Go": {
+      "why": "少数岗位列为可选语言；你已有 Java/Python，性价比低于框架类技能。",
+      "resources": [
+        {"name": "Go 官方教程", "url": "https://go.dev/tour/"}
+      ],
+      "tasks": ["用 Go 写一个能并发抓取的命令行小工具"],
+      "verify": "能用 goroutine + channel 写出清晰并发代码",
+      "hours": 20,
+      "priority": 4
+    },
+    "AI Coding": {
+      "why": "JD 明确要求会用 Claude Code / Codex / Cursor 等工具。",
+      "resources": [
+        {"name": "Claude Code 文档", "url": "https://docs.anthropic.com/en/docs/claude-code/overview"}
+      ],
+      "tasks": ["用 AI 编程工具完整做一个小功能并保留交互记录", "总结哪些场景提效、哪些场景反而帮倒忙"],
+      "verify": "能在面试里讲一个具体的 AI 辅助开发案例与质量把控方法",
+      "hours": 3,
+      "priority": 3
+    },
+    "React": {
+      "why": "部分全栈型 Agent 岗要求前端框架；你目前是原生 HTML/CSS/JS。",
+      "resources": [
+        {"name": "React 官方文档", "url": "https://react.dev/learn"}
+      ],
+      "tasks": ["用 React 重写 JobHunter 的对话界面"],
+      "verify": "能用组件 + state 实现一个带加载态的对话页",
+      "hours": 12,
+      "priority": 4
+    },
+    "Docker": {
+      "why": "部署类 JD 常出现；保证你的项目能一键跑起来。",
+      "resources": [
+        {"name": "Docker 官方文档", "url": "https://docs.docker.com/get-started/"}
+      ],
+      "tasks": ["给 StudyAgent 写 Dockerfile 与 docker-compose", "在容器里跑通 ingest + cli"],
+      "verify": "一条命令能让陌生机器跑起你的项目",
+      "hours": 5,
+      "priority": 3
+    }
+  }
+}

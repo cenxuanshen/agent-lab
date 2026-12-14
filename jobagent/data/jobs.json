@@ -1,0 +1,499 @@
+{
+  "jobs": [
+    {
+      "id": "j1",
+      "company": "萌想科技",
+      "title": "AI Agent 开发实习生 · 智能体系统与服务端",
+      "city": "上海",
+      "pay": "200-250/天",
+      "schedule": "5天/周 · 3个月",
+      "deadline": "2027-11-07",
+      "grad": "27/28届优先",
+      "tier": "S",
+      "skills": [
+        "Python",
+        "Java",
+        "LLM",
+        "Agent",
+        "RAG",
+        "工具调用",
+        "MCP",
+        "Memory",
+        "Git",
+        "benchmark",
+        "开源"
+      ],
+      "note": "加分项逐条对应 StudyAgent 项目",
+      "url": "https://www.shixiseng.com/intern/inn_hbjzzcjxsjsy",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "j2",
+      "company": "熵链科技",
+      "title": "AI Agent 开发实习生",
+      "city": "杭州",
+      "pay": "400/天",
+      "schedule": "5天/周 · 3个月",
+      "deadline": "2027-01-11",
+      "grad": "27/28届",
+      "tier": "S",
+      "skills": [
+        "Python",
+        "Java",
+        "Go",
+        "API",
+        "数据库",
+        "AI Coding",
+        "RAG",
+        "向量数据库",
+        "LangChain",
+        "Agent"
+      ],
+      "note": "薪资最高，明确28届",
+      "url": "https://www.shixiseng.com/intern/inn_82rwwolide74",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "j3",
+      "company": "中国移动数智事业部",
+      "title": "焕新·鸿鹄 2027 寒假线上实习",
+      "city": "线上",
+      "pay": "无津贴",
+      "schedule": "时间自主",
+      "deadline": "2027-01-10",
+      "grad": "在校生",
+      "tier": "S",
+      "skills": [
+        "AI Agent",
+        "工作流",
+        "开源",
+        "RAG",
+        "实习证明",
+        "校招绿通"
+      ],
+      "note": "AI Agent 工作流课题，适合异地",
+      "url": "https://aihuanxin.cn/honghu/#/practiceApply?id=2130930977235935233",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "j4",
+      "company": "奥迪",
+      "title": "Intern, Agent & Software Develop",
+      "city": "北京",
+      "pay": "150-200/天",
+      "schedule": "5天/周 · 6个月",
+      "deadline": "2027-03-11",
+      "grad": "本科可投",
+      "tier": "A",
+      "skills": [
+        "Python",
+        "Vibe Coding",
+        "RAG",
+        "LangGraph",
+        "FastAPI",
+        "agent",
+        "英语"
+      ],
+      "note": "外企，需中英双语",
+      "url": "https://www.shixiseng.com/intern/inn_wbmjqgoof0vi",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "j5",
+      "company": "原力金智",
+      "title": "AI Agent 研发实习生",
+      "city": "北京",
+      "pay": "300/天",
+      "schedule": "5天/周 · 6个月",
+      "deadline": "2027-04-24",
+      "grad": "本科可投",
+      "tier": "A",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "LangChain",
+        "LangGraph",
+        "开源",
+        "Prompt",
+        "Tool Calling",
+        "RAG"
+      ],
+      "note": "看重开源与工具调用",
+      "url": "https://www.shixiseng.com/intern/inn_2mimjhsdf0o9",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "j6",
+      "company": "西门子医疗",
+      "title": "AI 智能体开发实习生",
+      "city": "上海",
+      "pay": "4.5K-6K/月",
+      "schedule": "3-4天/周 · 6个月",
+      "deadline": "未标注",
+      "grad": "本科",
+      "tier": "A",
+      "skills": [
+        "RAG",
+        "agent",
+        "文档智能",
+        "原型",
+        "MVP",
+        "Python"
+      ],
+      "note": "出勤要求低，对在校生友好",
+      "url": "https://league.rc114.com/Union/Position?jobId=68102D5F-C363-4C15-9822-54EBB3D8A383",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "j7",
+      "company": "博世中国",
+      "title": "AI 应用开发实习生",
+      "city": "苏州",
+      "pay": "180-200/天",
+      "schedule": "5天/周 · 6个月",
+      "deadline": "2027-02-24",
+      "grad": "本科/硕士",
+      "tier": "A",
+      "skills": [
+        "Python",
+        "Agent",
+        "RAG",
+        "MCP",
+        "技能插件",
+        "LangChain",
+        "LangGraph",
+        "六级"
+      ],
+      "note": "500强，有转正机会",
+      "url": "https://www.shixiseng.com/intern/inn_nzlhyjk9iswu",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "j8",
+      "company": "普惠恒丰",
+      "title": "AI 医疗大模型应用开发实习生",
+      "city": "南京",
+      "pay": "未标注",
+      "schedule": "可远程",
+      "deadline": "2027-01-08",
+      "grad": "本科",
+      "tier": "A",
+      "skills": [
+        "Prompt",
+        "RAG",
+        "LangChain",
+        "向量数据库",
+        "Agent",
+        "记忆机制",
+        "Function Calling",
+        "Python",
+        "PyTorch"
+      ],
+      "note": "可远程，但要求偏高",
+      "url": "https://www.deizao.net/index/index/shixixq/jobid/316580",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "j9",
+      "company": "招商银行郑州分行",
+      "title": "数字金融实习生",
+      "city": "郑州",
+      "pay": "未标注",
+      "schedule": "1个月起",
+      "deadline": "2026-12-31",
+      "grad": "本科可投",
+      "tier": "B",
+      "skills": [
+        "Java",
+        "Python",
+        "React",
+        "SQL",
+        "数据建模",
+        "AI辅助"
+      ],
+      "note": "离山西近，有校招直通",
+      "url": "https://www.yinhangzhaopin.com/zsyh/2026-12-10/233164.htm",
+      "direction": [
+        "后端开发",
+        "数据/其他"
+      ]
+    },
+    {
+      "id": "j10",
+      "company": "IAV 中国",
+      "title": "AI Agent 开发实习生 · 法规智能平台",
+      "city": "上海",
+      "pay": "150-200/天",
+      "schedule": "5天/周 · 6个月",
+      "deadline": "2027-10-15",
+      "grad": "本科在读",
+      "tier": "B",
+      "skills": [
+        "Python",
+        "Prompt",
+        "RAG",
+        "Agent",
+        "开源",
+        "个人项目"
+      ],
+      "note": "门槛友好，适合练手",
+      "url": "https://www.shixiseng.com/intern/inn_nzosressiyep",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "j11",
+      "company": "跨赴科技",
+      "title": "Agent 开发实习生",
+      "city": "北京",
+      "pay": "180-250/天",
+      "schedule": "5天/周",
+      "deadline": "2027-01-04",
+      "grad": "27届",
+      "tier": "B",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "LLM",
+        "工具调用",
+        "Agent",
+        "Prompt",
+        "工作流"
+      ],
+      "note": "写明27届，可试投",
+      "url": "https://wap.shixiseng.com/intern/inn_wljfsfwkjm25",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "j12",
+      "company": "泽荙科技",
+      "title": "AI 系统与 Agent 框架实习生",
+      "city": "深圳",
+      "pay": "100-150/天",
+      "schedule": "1天/周 · 3个月",
+      "deadline": "2027-01-09",
+      "grad": "硕士",
+      "tier": "B",
+      "skills": [
+        "Python",
+        "LangGraph",
+        "AutoGen",
+        "RAG",
+        "向量数据库",
+        "召回率",
+        "Mock测试",
+        "评测"
+      ],
+      "note": "评测内容与 StudyAgent benchmark 极像",
+      "url": "https://wap.shixiseng.com/intern/inn_1jznpdncmu74",
+      "direction": [
+        "Agent 开发",
+        "AI 应用",
+        "数据/其他"
+      ]
+    },
+    {
+      "id": "j13",
+      "company": "EcoFlow 正浩创新",
+      "title": "AI 应用开发工程师",
+      "city": "深圳",
+      "pay": "100-150/天",
+      "schedule": "1个月",
+      "deadline": "2026-12-31",
+      "grad": "27届",
+      "tier": "B",
+      "skills": [
+        "Python",
+        "LLM",
+        "Agent",
+        "RAG",
+        "Prompt",
+        "HTTP接口"
+      ],
+      "note": "届别不符，优先级低",
+      "url": "https://www.cdkjfw.cn/rc/gwxx.html?Id=inn_v4ftmtojiaan",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "m_1",
+      "company": "小红书",
+      "title": "Agent 实习生 · 交互实验室（28/29届）",
+      "city": "深圳",
+      "pay": "薪资面议",
+      "schedule": "5天/周 · 3个月",
+      "deadline": "2027-10-10",
+      "grad": "28/29届",
+      "tier": "A",
+      "skills": [
+        "Agent",
+        "Workflow",
+        "工具调用",
+        "Function Calling",
+        "多智能体",
+        "状态管理",
+        "评测",
+        "多模态",
+        "开源"
+      ],
+      "note": "构建可运行 Agent 核心链路，多工具编排/函数调用/任务队列/长期任务状态恢复；有 CCF-A 一作优先。与你 StudyAgent 的编排与记忆机制对口。",
+      "url": "https://www.shixiseng.com/intern/inn_d6nx4bzv5vh0",
+      "source": "manual",
+      "direction": [
+        "Agent 开发"
+      ]
+    },
+    {
+      "id": "m_2",
+      "company": "火山方舟（成都萌想科技代招）",
+      "title": "豆包 AI 大模型 FDE 实习生",
+      "city": "杭州",
+      "pay": "10.5K-10.8K/月",
+      "schedule": "3个月以上",
+      "deadline": "未标注",
+      "grad": "28届",
+      "tier": "S",
+      "skills": [
+        "Python",
+        "Java",
+        "全栈",
+        "LangChain",
+        "AutoGPT",
+        "RAG",
+        "Agent",
+        "Workflow",
+        "多智能体",
+        "大模型评测"
+      ],
+      "note": "28届本科及以上明确；火山引擎大模型平台，设计复杂 Agent 架构与 Workflow，多智能体协同。实习僧校地平台发布，投递前核实实际用人单位。",
+      "url": "https://league.rc114.com/School/Position?jobId=F00E845E-2D0F-4CA5-9C93-BE0E10A0592C",
+      "source": "manual",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "m_3",
+      "company": "字节跳动 · 抖音电商",
+      "title": "数据 Agent 研发实习生（28届）",
+      "city": "未标注",
+      "pay": "500/天",
+      "schedule": "未标注",
+      "deadline": "未标注",
+      "grad": "28届",
+      "tier": "A",
+      "skills": [
+        "Python",
+        "Java",
+        "Go",
+        "RAG",
+        "Agent",
+        "Prompt",
+        "数据仓库"
+      ],
+      "note": "来自牛客《28届寒假实习信息汇总》帖，表现优秀有转正机会；原帖写明技术栈与方向，投递前请核实岗位是否仍在招。",
+      "url": "https://www.quanzhi.com/job/6ad6db3caa5119743a61e130",
+      "source": "manual",
+      "direction": [
+        "Agent 开发",
+        "AI 应用",
+        "数据/其他"
+      ]
+    },
+    {
+      "id": "m_4",
+      "company": "恒生聚源",
+      "title": "Python AI Agent 开发实习生",
+      "city": "上海",
+      "pay": "120-150/天",
+      "schedule": "5天/周 · 6个月",
+      "deadline": "2027-11-30",
+      "grad": "27届",
+      "tier": "B",
+      "skills": [
+        "Python",
+        "Agent",
+        "Function Calling",
+        "Tool Use",
+        "ReAct",
+        "Multi-Agent",
+        "LangChain",
+        "LangGraph",
+        "LlamaIndex",
+        "MCP",
+        "FastAPI",
+        "Flask",
+        "向量数据库",
+        "评测",
+        "Prompt",
+        "开源"
+      ],
+      "note": "恒生电子控股子公司，金融资讯方向。技能要求与你 StudyAgent 高度重合（含 MCP/评测/开源加分）；但写明 27 届，28 届可试投并先问 HR。",
+      "url": "https://www.liepin.com/lptjob/87106805",
+      "source": "manual",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "id": "m_5",
+      "company": "深圳硅基天工科技",
+      "title": "AI 应用开发实习生（创业方向）",
+      "city": "长沙",
+      "pay": "100-150/天",
+      "schedule": "5天/周 · 6个月",
+      "deadline": "2027-02-28",
+      "grad": "在读本科/研究生",
+      "tier": "B",
+      "skills": [
+        "大模型 API",
+        "Prompt",
+        "RAG",
+        "Agent",
+        "LangChain",
+        "LlamaIndex",
+        "全栈"
+      ],
+      "note": "在读本科可投；基于大模型 API 搭建 Demo，Prompt/RAG/工具调用/Agent 流程编排，要求能做可运行原型。地点长沙，若能接受是练手好选择。",
+      "url": "https://www.liepin.com/lptjob/87056733",
+      "source": "manual",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "岑选伸",
+  "target": "AI Agent 开发实习生",
+  "skills": ["Python","Java","Flask","Spring Boot","SQLite","Playwright","Git","GitHub",
+             "大模型 API","LLM","RAG","检索增强生成","TF-IDF","BM25","Prompt Engineering",
+             "Agent Loop","Function Calling","工具调用","MCP","Agent","Memory","记忆",
+             "benchmark","评测","开源","FastAPI","RESTful API","HTML/CSS/JavaScript",
+             "多线程","PyInstaller","Linux","并发"],
+  "projects": [
+    "StudyAgent：ReAct Agent Loop + MCP 风格工具注册 + BM25 RAG + SQLite 记忆 + benchmark 评测 + CLI/Flask Web",
+    "RAG 知识库问答系统：TF-IDF + 余弦相似度 + 智谱 AI API + 多格式文档解析",
+    "xxt-review-agent：Playwright 自动化 + OpenAI 兼容 API + 间隔重复算法 + PyInstaller",
+    "DocBridge：多格式文档转换 Web 工具"
+  ],
+  "availability": {"days_per_week": null, "months": null, "cities": []}
+}

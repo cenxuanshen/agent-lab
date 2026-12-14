@@ -1,0 +1,283 @@
+{
+  "name": "示例同学",
+  "target": "AI Agent 开发实习生",
+  "contact": {
+    "phone": "13800000000",
+    "email": "example@example.com",
+    "school": "示例大学",
+    "github": "github.com/yourname",
+    "city": "示例城市"
+  },
+  "education": {
+    "school": "示例大学",
+    "major": "计算机科学与技术 · 本科在读",
+    "date": "2024.09 – 2028.06",
+    "courses": "数据结构与算法、算法设计与分析、Java 语言程序设计、面向对象程序设计、计算机组成与体系结构"
+  },
+  "summary": [
+    {
+      "text": "具备 Python + Java 双语言工程能力，独立开发并开源 4 个完整项目，覆盖 Agent 工具调用、LLM API 集成、RAG 检索增强生成、浏览器自动化与 Web 服务。",
+      "skills": [
+        "Python",
+        "Java",
+        "Agent",
+        "工具调用",
+        "LLM",
+        "RAG",
+        "开源"
+      ]
+    },
+    {
+      "text": "有从 0 到 1 的交付经验：RAG 系统完成 5 种格式解析与 821 文本块检索链路，学习通助手实现 4 类入口并发抓取并打包为单文件 exe。",
+      "skills": [
+        "RAG",
+        "并发",
+        "Python"
+      ]
+    },
+    {
+      "text": "重视工程细节与信息安全：Cookie 与 API Key 仅驻留内存，项目附 README 与部署指南，xxt-review-agent 累计 14 次提交、6 个版本迭代。",
+      "skills": [
+        "Git",
+        "开源",
+        "安全"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "编程语言",
+      "text": "熟练掌握 Java 与 Python（以 Python 独立开发并开源 Flask + SQLite + Playwright 项目）",
+      "skills": [
+        "Java",
+        "Python",
+        "Flask",
+        "SQLite",
+        "Playwright",
+        "开源"
+      ]
+    },
+    {
+      "label": "AI 应用",
+      "text": "大模型 API 调用（OpenAI 兼容接口、智谱 AI）、RAG 检索增强生成（TF-IDF 段落检索 + LLM 生成）、Prompt Engineering",
+      "skills": [
+        "LLM",
+        "大模型 API",
+        "RAG",
+        "TF-IDF",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "label": "后端与数据",
+      "text": "Flask、Spring Boot、RESTful API、SQLite 数据建模、多线程并发任务处理、Maven",
+      "skills": [
+        "Flask",
+        "Spring Boot",
+        "RESTful API",
+        "SQLite",
+        "并发"
+      ]
+    },
+    {
+      "label": "工具链",
+      "text": "Git / GitHub、Playwright 浏览器自动化、PyInstaller、Linux 基础命令、IDEA、Apache PDFBox / POI",
+      "skills": [
+        "Git",
+        "GitHub",
+        "Playwright",
+        "Linux"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "StudyAgent · 工具调用与记忆 Agent 系统",
+      "role": "独立开发",
+      "date": "2026.12",
+      "sub": "实现 ReAct 风格 Agent Loop，工具以 MCP / Function Calling 风格 JSON Schema 统一注册；提供 CLI 与 Flask Web 两种交互方式",
+      "sub_skills": [
+        "MCP",
+        "Function Calling",
+        "Agent Loop",
+        "Agent",
+        "Flask"
+      ],
+      "bullets": [
+        {
+          "text": "实现「决策 → 工具执行 → 观察 → 再决策」循环，逐步输出可观测 trace（工具名、参数、结果摘要），支持最大步数保护与失败恢复。",
+          "skills": [
+            "Agent Loop",
+            "Agent",
+            "工具调用",
+            "可观测"
+          ]
+        },
+        {
+          "text": "纯 Python 实现 BM25 段落检索与文档切分，预留 Embedding 向量检索插槽，构建 RAG 问答链路。",
+          "skills": [
+            "Python",
+            "BM25",
+            "RAG",
+            "向量数据库",
+            "Embedding"
+          ]
+        },
+        {
+          "text": "设计「短期会话窗口 + SQLite 长期记忆」的 Memory 机制，支持跨会话记住与检索用户事实。",
+          "skills": [
+            "Memory",
+            "记忆",
+            "SQLite",
+            "上下文管理"
+          ]
+        },
+        {
+          "text": "编写 7 条 benchmark 评测集，工具调用准确率与回答有据率均达 100%；支持通过环境变量无缝切换 OpenAI 兼容模型。",
+          "skills": [
+            "benchmark",
+            "评测",
+            "工具调用",
+            "LLM",
+            "开源"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "RAG 知识库问答系统",
+      "role": "检索增强生成 · 独立开发",
+      "date": "2026.06 – 2026.07",
+      "sub": "开源：github.com/yourname/java-rag-knowledge-base",
+      "bullets": [
+        {
+          "text": "独立实现 TF-IDF 权重计算与余弦相似度检索，在 821 个文本块、约 40 万字本地知识库中定位相关段落，构建检索增强问答链路。",
+          "skills": [
+            "RAG",
+            "TF-IDF",
+            "检索增强生成"
+          ]
+        },
+        {
+          "text": "基于 Apache PDFBox 与 POI 统一抽取 PDF、Word、Excel、Markdown、TXT 5 种格式文本，完成知识库文档解析与分块。",
+          "skills": [
+            "文档解析",
+            "PDF"
+          ]
+        },
+        {
+          "text": "封装 OkHttp + Gson 调用智谱 AI API，以检索片段为上下文生成有依据的回答，降低大模型幻觉。",
+          "skills": [
+            "大模型 API",
+            "LLM",
+            "RAG",
+            "Prompt"
+          ]
+        },
+        {
+          "text": "基于 Spring Boot + Thymeleaf 搭建问答界面，支持命令行与浏览器两种交互方式。",
+          "skills": [
+            "Spring Boot",
+            "Java"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "xxt-review-agent · 学习通复习助手",
+      "role": "Python 自动化 + LLM · 独立开发",
+      "date": "2026.10 – 2026.12",
+      "sub": "开源：github.com/yourname/xxt-review-agent｜发布 Windows 单文件版，14 次提交、6 个版本迭代",
+      "bullets": [
+        {
+          "text": "使用 Playwright 驱动系统 Edge 完成自动化登录并捕获 Cookie，Cookie 与 API Key 仅驻留内存，规避敏感信息落盘。",
+          "skills": [
+            "Playwright",
+            "工具调用",
+            "安全"
+          ]
+        },
+        {
+          "text": "解析章节测验、独立作业、考试回顾、课程资料 4 类入口，基于线程池实现 4 并发抓取，题目配图自动存入 SQLite。",
+          "skills": [
+            "并发",
+            "Python",
+            "SQLite"
+          ]
+        },
+        {
+          "text": "接入 OpenAI 兼容接口生成题目解析并按题缓存；设计 1/3/7/15/30/60 天间隔重复计划，依据历史答题记录自动迁移复习状态。",
+          "skills": [
+            "LLM",
+            "大模型 API",
+            "Memory",
+            "状态管理"
+          ]
+        },
+        {
+          "text": "实现答题记录、错题本、题库编辑与 JSON / CSV 导出，用 PyInstaller 打包为单文件 exe。",
+          "skills": [
+            "Python",
+            "工程化"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DocBridge · 多格式文档转换工具",
+      "role": "Web 工具 · 独立开发",
+      "date": "2026.05 – 2026.07",
+      "sub": "开源：github.com/yourname/DocBridge",
+      "bullets": [
+        {
+          "text": "基于 Apache POI 与 iText 7 实现 Word ↔ PDF、Excel → PDF 转换，保留文字样式、表格结构与图片。",
+          "skills": [
+            "Java",
+            "文档处理"
+          ]
+        },
+        {
+          "text": "设计 50MB 文件大小限制、转换进度条与拖拽上传；用 Thymeleaf + 原生 CSS / JavaScript 实现深浅主题切换与响应式布局。",
+          "skills": [
+            "前端",
+            "Web"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Minisys-1 单周期 CPU 设计",
+      "role": "Verilog / FPGA · 课程项目",
+      "date": "2026.05 – 2026.06",
+      "sub": "",
+      "bullets": [
+        {
+          "text": "基于哈佛结构设计支持 31 条 MIPS 指令的单周期 CPU，独立负责 64KB 数据 RAM 与统一编址 I/O 外设子系统，完成仿真与下板验证。",
+          "skills": [
+            "Verilog",
+            "FPGA",
+            "硬件"
+          ]
+        }
+      ]
+    }
+  ],
+  "opensource": [
+    {
+      "text": "3 个项目全部开源在 GitHub（xxt-review-agent、java-rag-knowledge-base、DocBridge），附 README 与部署文档。",
+      "skills": [
+        "开源",
+        "Git",
+        "GitHub"
+      ]
+    },
+    {
+      "text": "xxt-review-agent 累计 14 次提交、6 个版本迭代，形成需求分析、编码实现、PyInstaller 打包到文档交付的完整闭环。",
+      "skills": [
+        "Git",
+        "工程化",
+        "开源"
+      ]
+    }
+  ]
+}

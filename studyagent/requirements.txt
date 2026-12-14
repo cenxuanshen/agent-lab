@@ -1,0 +1,4 @@
+# 核心运行：标准库即可，以下为可选增强
+flask>=3.0          # Web UI（不用 Web 可不装）
+requests>=2.28      # 接真实 LLM 时需要；离线 Mock 模式不需要
+pypdf>=4.0          # 导入 PDF 文档时需要；只导 MD/TXT 不需要

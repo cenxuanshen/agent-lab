@@ -1,0 +1,40 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---------- 密钥与本地配置 ----------
+.env
+.env.local
+*.key
+
+# ---------- 运行时数据 ----------
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# 个人简历数据（仓库内只保留 resume_base.example.json 脱敏模板）
+jobagent/data/resume_base.json
+jobagent/data/resume_base.bak.json
+jobagent/data/tailored/
+jobagent/data/apply_state.json
+jobagent/data/cache/
+
+# StudyAgent 运行时索引与记忆
+studyagent/data/index.json
+studyagent/data/memory.db
+
+# ---------- 体积较大的二进制 ----------
+# OCR 中文语言包约 17MB，不入库，README 内说明下载方式
+jobagent/tessdata/
+
+# ---------- 本地产物 ----------
+.workbuddy/
+resume-output/
+output/
+*.pdf
+*.docx

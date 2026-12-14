@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+data/apply_state.json
+data/cache/
+data/tailored/
