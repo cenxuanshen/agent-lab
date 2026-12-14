@@ -62,7 +62,8 @@ JOB_ROUTES = [
     ("mark_applied", ("已投", "投了", "投递了", "标记", "记一下已投")),
     ("list_applied", ("投过什么", "投过哪些", "投递记录", "投了哪些", "记录", "进度", "状态")),
     ("tailor_resume", ("改简历", "改一份", "针对性修改", "定制简历", "重写简历", "按岗位改", "生成简历")),
-    ("learning_plan", ("学习", "学什么", "怎么准备", "学习建议", "学习计划", "补缺口", "怎么补", "路线")),
+    ("learning_plan", ("学习", "学什么", "怎么准备", "学习建议", "学习计划", "补缺口", "怎么补", "路线",
+                       "补什么", "缺什么", "要补", "技能缺口", "还差", "需要学")),
     ("match_resume", ("匹配", "匹配度", "适配", "合不合适", "适不适合", "能不能投", "打分", "差距", "缺口")),
     ("make_greeting", ("打招呼", "求职信", "文案", "开场白", "怎么跟")),
     ("search_jobs", ("岗位", "有哪些", "能投", "找", "检索", "S级", "A级", "B级", "推荐", "截止")),
@@ -95,7 +96,9 @@ def _parse_args(query: str, name: str) -> dict:
         return a
     if name == "search_jobs":
         args = {}
-        for city in ("北京", "上海", "杭州", "深圳", "南京", "苏州", "郑州", "线上"):
+        # 城市从岗位库动态收集，避免硬编码列表漏掉新导入的城市
+        cities = sorted({j.get("city", "") for j in jobs if j.get("city")}, key=len, reverse=True)
+        for city in cities:
             if city in query:
                 args["city"] = city
                 break
@@ -104,13 +107,31 @@ def _parse_args(query: str, name: str) -> dict:
             if _re.search(rf"\b{tier}\s*级", query, _re.I) or f"{tier}级" in query:
                 args["tier"] = tier
                 break
+        # 抽一个技能/方向关键词，让检索更聚焦（「北京的 Agent 实习」→ query=Agent）
+        for kw in ("Agent", "RAG", "大模型", "LLM", "算法", "后端", "Java", "Python", "数据"):
+            if kw.lower() in query.lower():
+                args["query"] = kw
+                break
         args["limit"] = 8
         return args
     return {}
 
 
 def _job_parser(query: str, routes: list[tuple]) -> tuple[str, dict] | None:
-    """求职路由解析器：按关键词选工具，再按工具抽取参数。"""
+    """求职路由解析器：按关键词选工具，再按工具抽取参数。
+
+    优先级修正：问题里没有指向具体公司或岗位 id 时（例如「帮我找北京的 Agent 实习，
+    看下匹配度」），即使出现「匹配」等词，也应先做岗位检索，
+    而不是硬走 match_resume 再回一句「未找到岗位」。
+    """
+    jobs = jt.load_jobs()
+    has_target = any(
+        j["id"].lower() in query.lower() or j["company"] in query for j in jobs
+    )
+    if not has_target:
+        for name, kws in routes:
+            if name == "search_jobs" and any(k in query for k in kws):
+                return ("search_jobs", _parse_args(query, "search_jobs"))
     for name, kws in routes:
         if any(k in query for k in kws):
             return (name, _parse_args(query, name))
@@ -121,6 +142,15 @@ def _synthesize(query: str, result: str) -> str:
     if result.startswith("__NO_HIT__"):
         return result.replace("__NO_HIT__ ", "") + "\n可以换个说法，或用 search_jobs 看看岗位库里有什么。"
     return result + "\n\n（以上来自岗位库与简历事实，截止日期请投递前到官方页面再次核实。）"
+
+
+def _fallback(query: str) -> str:
+    """没命中任何工具时的引导话术（求职领域版，避免落到通用引擎兜底文案）。"""
+    return ("这个问题我暂时没对上合适的工具。可以这样问我：\n"
+            "· 「北京有哪些 Agent 岗位」——按城市/方向检索\n"
+            "· 「萌想科技我匹配多少」——看命中与缺口\n"
+            "· 「熵链科技要补什么」——按缺口出学习计划\n"
+            "· 「按奥迪改一份简历」——只重排真实经历，不新增技能")
 
 
 def build_tools() -> ToolRegistry:
@@ -197,7 +227,7 @@ def build_tools() -> ToolRegistry:
 def make_agent() -> Agent:
     if USE_MOCK_LLM:
         llm = MockLLM(model="job-hunter-mock", routes=JOB_ROUTES,
-                      synthesizer=_synthesize, parser=_job_parser)
+                      synthesizer=_synthesize, parser=_job_parser, fallback=_fallback)
     else:
         llm = OpenAILLM()
     return Agent(llm=llm, registry=build_tools(), system_prompt=SYSTEM_PROMPT)

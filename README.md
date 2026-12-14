@@ -1,11 +1,28 @@
 # AI Agent 实践：一套引擎，两个真实场景
 
+![JobHunter 岗位库](jobagent/docs/screenshots/jobs.png)
+
 两个能直接跑起来的 Agent 项目，共用同一个 ReAct 引擎：
 
 - **StudyAgent** —— 通用 Agent 引擎本体：ReAct 循环、MCP 风格工具注册、BM25 检索、SQLite 长期记忆、逐步骤 trace、benchmark 评测
 - **JobHunter** —— 把同一套引擎接上求职工具集，做成一个真能用的求职工作台（岗位检索 / 简历匹配 / 定制改写 / 学习计划 / 投递看板 / 简历上传解析）
 
 > 想验证「引擎是真的、不是 demo 拼接」：两个项目共用 `agent.py` / `llm.py` / `tools/base.py`，差别只在 system prompt 与工具注册表。
+
+---
+
+## 界面
+
+<table>
+<tr>
+<td width="50%"><img src="jobagent/docs/screenshots/overview.png" alt="总览"><br><sub><b>总览</b>：岗位数、已投、平均匹配度、临近截止与最值得投</sub></td>
+<td width="50%"><img src="jobagent/docs/screenshots/match.png" alt="简历匹配"><br><sub><b>简历匹配</b>：命中技能与缺口分开列，缺口明确标注「不会写进简历」</sub></td>
+</tr>
+<tr>
+<td><img src="jobagent/docs/screenshots/chat.png" alt="对话与轨迹"><br><sub><b>对话与轨迹</b>：自然语言提问 → 工具调用 → 逐步 trace</sub></td>
+<td><img src="jobagent/docs/screenshots/about.png" alt="架构与边界"><br><sub><b>架构与边界</b>：分层结构、7 个工具 schema、写清「没做什么」</sub></td>
+</tr>
+</table>
 
 ---
 

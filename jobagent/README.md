@@ -1,5 +1,7 @@
 # JobHunter Agent · 求职助手
 
+![JobHunter 岗位库](docs/screenshots/jobs.png)
+
 一个**真正能用来找实习的 Agent**：岗位检索、简历匹配打分、投递状态管理、打招呼文案素材。
 
 它不是孤立项目，而是复用 `studyagent` 的 Agent 引擎（ReAct 循环、trace 可观测、LLM 客户端），只替换了「Skills」——**同一套引擎 + 不同工具集**，这正是 Agent 岗 JD 里反复提到的「Skills / MCP / 工具接入」的实战演示。

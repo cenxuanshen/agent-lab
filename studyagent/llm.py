@@ -69,13 +69,14 @@ class MockLLM:
     ]
 
     def __init__(self, model: str = "mock-agent-1", routes: list[tuple] | None = None,
-                 synthesizer=None, parser=None):
+                 synthesizer=None, parser=None, fallback=None):
         self.model = model
-        # 允许子类/外部替换路由表、参数解析器与答案汇总器，便于复用到其他领域 Agent。
+        # 允许子类/外部替换路由表、参数解析器、答案汇总器与兜底话术，便于复用到其他领域 Agent。
         if routes is not None:
             self.ROUTES = list(routes)
         self._synthesizer = synthesizer
         self._parser = parser
+        self._fallback = fallback
 
     @staticmethod
     def _last_user(messages: list[dict]) -> str:
@@ -155,7 +156,7 @@ class MockLLM:
                         "function": {"name": name, "arguments": json.dumps(args, ensure_ascii=False)},
                     }],
                 }
-        return {"role": "assistant", "content": self._fallback(query)}
+        return {"role": "assistant", "content": (self._fallback or self._default_fallback)(query)}
 
     @staticmethod
     def _synthesize(query: str, result: str) -> str:
@@ -166,6 +167,6 @@ class MockLLM:
                 "以上结论均来自工具返回的内容；如需更精确的答案，可补充文档或配置真实大模型。")
 
     @staticmethod
-    def _fallback(query: str) -> str:
+    def _default_fallback(query: str) -> str:
         return ("我是一个带工具调用能力的 Agent。当前问题没有匹配到可用工具。"
                 "你可以让我「检索文档」「计算表达式」「记住某事」或「回想之前的记忆」。")

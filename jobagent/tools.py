@@ -86,8 +86,10 @@ def match_resume(job_id: str = "", company: str = "") -> str:
     if target is None and company:
         target = next((j for j in jobs if company.lower() in j["company"].lower()), None)
     if target is None:
-        ids = ", ".join(f"{j['id']}={j['company']}" for j in jobs[:6])
-        return f"__NO_HIT__ 未找到岗位。可用 id：{ids} ..."
+        ids = "、".join(f"{j['id']}={j['company']}" for j in jobs[:6])
+        return ("__NO_HIT__ 没听出你要问哪家公司或岗位。可以说「萌想科技这个岗位我匹配多少」，"
+                "或先问「北京有哪些 Agent 岗位」。"
+                f"（岗位库示例：{ids} …）")
 
     # 与 tailor.py / learning.py 共用同一事实源（resume_base.json 的技能标签），
     # 保证 Agent、Web、定制简历、学习计划四处的匹配度口径完全一致。
