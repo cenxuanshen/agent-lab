@@ -22,6 +22,7 @@ from job_errors import ValidationError
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 BASE_PATH = DATA / "resume_base.json"
+EXAMPLE_PATH = DATA / "resume_base.example.json"
 BACKUP_PATH = DATA / "resume_base.bak.json"
 CATALOG_PATH = DATA / "skill_catalog.json"
 UPLOAD_DIR = DATA / "resume_uploads"
@@ -660,6 +661,22 @@ def apply(data: dict) -> dict:
         "path": str(BASE_PATH),
         "message": "已更新简历底座，匹配度/定制简历/学习计划将按新简历计算",
     }
+
+
+def ensure_base() -> str:
+    """保证简历底座存在。
+
+    首次运行（例如刚 clone 本仓库）时 data/resume_base.json 还未生成，
+    这里从脱敏模板 resume_base.example.json 初始化一份，让全站功能立即可用。
+    返回初始化来源：existing / example / missing。
+    """
+    if BASE_PATH.exists():
+        return "existing"
+    if EXAMPLE_PATH.exists():
+        BASE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(EXAMPLE_PATH, BASE_PATH)
+        return "example"
+    return "missing"
 
 
 def current() -> dict:

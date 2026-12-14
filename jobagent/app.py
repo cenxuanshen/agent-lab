@@ -487,4 +487,8 @@ def chat():
 
 if __name__ == "__main__":
     import os
+    _src = resume_admin.ensure_base()
+    if _src == "example":
+        print("[init] 未找到 data/resume_base.json，已用脱敏模板初始化。"
+              "请在网页「我的简历」上传自己的简历以替换。")
     app.run(host="127.0.0.1", port=int(os.getenv("PORT", "5001")), debug=False)

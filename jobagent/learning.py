@@ -77,9 +77,10 @@ def _is_owned(skill: str, owned: set[str]) -> bool:
 
 def build_plan(job: dict, weeks: int = 4,
                catalog_path: Path = CATALOG_PATH, base_path: Path = BASE_PATH) -> LearningPlan:
+    from tailor import _load_base, match_only
+
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))["skills"]
-    base = json.loads(base_path.read_text(encoding="utf-8"))
-    from tailor import match_only
+    base = _load_base(base_path)
     matched = match_only(job, base_path)
     owned = _owned_skills(base)
 

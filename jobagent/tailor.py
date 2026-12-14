@@ -95,9 +95,17 @@ class MatchResult:
     required: list[str]
 
 
+def _load_base(base_path: Path) -> dict:
+    """读取简历底座；首次运行缺失时从脱敏模板初始化，避免直接抛 FileNotFoundError。"""
+    if not base_path.exists():
+        from resume_admin import ensure_base
+        ensure_base()
+    return json.loads(base_path.read_text(encoding="utf-8"))
+
+
 def match_only(job: dict, base_path: Path = BASE_PATH) -> MatchResult:
     """纯计算匹配，无副作用（不写 HTML）。全站统一口径入口。"""
-    base = json.loads(base_path.read_text(encoding="utf-8"))
+    base = _load_base(base_path)
     return score_job(job, collect_skills(base))
 
 
@@ -110,7 +118,7 @@ def score_job(job: dict, all_skills: list[str]) -> MatchResult:
 
 
 def tailor(job: dict, base_path: Path = BASE_PATH) -> TailorResult:
-    base = json.loads(base_path.read_text(encoding="utf-8"))
+    base = _load_base(base_path)
     required = job.get("skills", [])
     m = score_job(job, collect_skills(base))
     hit, missing, ratio = m.hit, m.missing, m.ratio
