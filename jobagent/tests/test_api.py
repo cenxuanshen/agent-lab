@@ -21,6 +21,9 @@ import jobadmin                # noqa: E402
 class ApiSmokeTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        # 真实启动时 app.py 的 __main__ 会调 ensure_base()；test_client 不走 __main__，
+        # 这里显式初始化，否则干净 clone（无 resume_base.json）时 _decorate 会 FileNotFoundError
+        app_module.resume_admin.ensure_base()
         app_module.app.config["TESTING"] = True
         cls.client = app_module.app.test_client()
 
