@@ -24,9 +24,10 @@ jobs:
           python-version: ${{ matrix.python-version }}
           cache: pip
 
-      # 只需 Flask：PDF/OCR 依赖在 resume_admin 里都是函数内懒加载
+      # Flask 供 jobagent/app.py；requests 供 studyagent/llm.py 顶层导入
+      # PDF/OCR 依赖在 resume_admin 里都是函数内懒加载，测试不触发
       - name: Install dependencies
-        run: pip install flask
+        run: pip install flask requests
 
       # 两个项目分开进程跑：studyagent/tools 与 jobagent/tools.py 同名，
       # 同一进程内会互相抢占 sys.modules，必须隔离
