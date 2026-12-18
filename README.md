@@ -1,5 +1,7 @@
 # AI Agent 实践：一套引擎，两个真实场景
 
+[![tests](https://github.com/cenxuanshen/agent-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/cenxuanshen/agent-lab/actions/workflows/tests.yml)
+
 ![JobHunter 岗位库](jobagent/docs/screenshots/jobs.png)
 
 两个能直接跑起来的 Agent 项目，共用同一个 ReAct 引擎：

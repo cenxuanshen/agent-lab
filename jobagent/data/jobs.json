@@ -494,6 +494,90 @@
         "Agent 开发",
         "AI 应用"
       ]
+    },
+    {
+      "company": "北京摸星科技",
+      "title": "寒假实习生 · 智能体开发工程师",
+      "city": "北京",
+      "pay": "未标注",
+      "schedule": "每周3天以上，寒假连续",
+      "deadline": "未标注",
+      "grad": "28届",
+      "tier": "S",
+      "skills": [
+        "Agent",
+        "LLM",
+        "工具调用",
+        "Prompt Engineering",
+        "多轮对话",
+        "Python",
+        "文本处理",
+        "工程化部署"
+      ],
+      "note": "北航就业网 2026-12-03 发布，明确「寒假实习生」。做 Agent 工程化：任务规划、工具调用、Prompt 优化、多轮对话链路、工程化封装部署，与 StudyAgent 项目高度重合。简历投 hr@moyuntuan.com。",
+      "url": "https://career.buaa.edu.cn/frontpage/buaa/html/recruitmentinfoForm.html?positionDetailId=04f02910a7ef4fa4af3178694b4e30a3&",
+      "id": "m_6",
+      "source": "manual",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "company": "MiniMax",
+      "title": "28届实习生 · 大模型/Agent 方向",
+      "city": "上海",
+      "pay": "未标注",
+      "schedule": "3个月以上，每周4天",
+      "deadline": "未标注",
+      "grad": "28届",
+      "tier": "A",
+      "skills": [
+        "大模型",
+        "Agent",
+        "Python",
+        "C++",
+        "Go",
+        "算法",
+        "AI Infra",
+        "多模态"
+      ],
+      "note": "中国地质大学就业网发布，自研 Hailuo 视频生成大模型。岗位含大模型算法、多模态、AI Infra、后端等；偏算法/Infra，与你的 Agent 应用层方向部分重合。内推码 7GSYRB2，飞书投递链接见原公告。",
+      "url": "https://jiuye.cugb.edu.cn/Zhaopin/xiaozhao.html?id=02a86265-ae33-bf45-7be8-e00c9210dc3f&type=0",
+      "id": "m_7",
+      "source": "manual",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
+    },
+    {
+      "company": "微创软件（上海）",
+      "title": "AI Agent 开发实习生",
+      "city": "上海",
+      "pay": "未标注",
+      "schedule": "未标注",
+      "deadline": "未标注",
+      "grad": "在校生可投",
+      "tier": "A",
+      "skills": [
+        "Agent",
+        "RAG",
+        "Function Calling",
+        "Prompt Engineering",
+        "Python",
+        "Azure OpenAI",
+        "Semantic Kernel",
+        "Fine-tuning"
+      ],
+      "note": "公众号 2026-12 发布。Azure OpenAI + Semantic Kernel 搭建企业级 Agent，做 RAG 架构优化、Function Calling 集成 API。栈与你的项目高度一致，但需 Azure 生态经验，可如实说明用 OpenAI 兼容接口的自研实现。需扫码投递，见原文。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzY4ODQxMjA5Mw==&mid=2247483835&idx=3&sn=f1f05d7c270f94aa7498529c0ea77ea7",
+      "id": "m_8",
+      "source": "manual",
+      "direction": [
+        "Agent 开发",
+        "AI 应用"
+      ]
     }
   ]
 }

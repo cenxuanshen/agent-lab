@@ -8,6 +8,8 @@ import os
 from dataclasses import dataclass
 from pathlib import Path
 
+from job_errors import ConfigError
+
 ROOT = Path(__file__).resolve().parent
 
 # 是否使用离线大脑：auto/1/true => 未配置 Key 时自动用 Mock
@@ -47,10 +49,6 @@ def _int(name: str, default: int, minimum: int = 1) -> int:
     if value < minimum:
         raise ConfigError(f"{name} 不能小于 {minimum}")
     return value
-
-
-class ConfigError(Exception):
-    """配置错误：启动时快速失败。"""
 
 
 @dataclass(frozen=True)

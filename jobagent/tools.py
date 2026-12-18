@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent
 JOBS_PATH = ROOT / "data" / "jobs.json"
 PROFILE_PATH = ROOT / "data" / "profile.json"
 STATE_PATH = ROOT / "data" / "apply_state.json"
-TODAY = date(2026, 12, 12)
+TODAY = date.today()   # 倒计时基准必须是当天；硬编码日期会让剩余天数随时间长年失真
 
 
 def load_jobs() -> list[dict]:
